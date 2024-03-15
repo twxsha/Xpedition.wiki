@@ -1,4 +1,4 @@
-### Welcome to the Xpedition Wiki!
+# Welcome to the Xpedition Wiki!
 <img width="1468" alt="Screenshot 2024-03-15 at 11 33 33 AM" src="https://github.com/twxsha/Xpedition/assets/99231564/6ecb2700-9c07-49d3-b741-4d36cb5ff2a3">
 
 
